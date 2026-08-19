@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 70" fill="none">
+  <defs>
+    <linearGradient id="sktl-pink-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E274FC" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+  </defs>
+
+  <!-- Scales of Justice / Lady Justice Icon -->
+  <g transform="translate(18, 6)">
+    <!-- Central Pillar -->
+    <path d="M22 10 L22 34" stroke="url(#sktl-pink-grad)" stroke-width="2" stroke-linecap="round"/>
+    <!-- Head / Radiance -->
+    <circle cx="22" cy="7" r="3.5" fill="none" stroke="url(#sktl-pink-grad)" stroke-width="1.8"/>
+    <!-- Balance Beam -->
+    <path d="M8 17 Q 22 13 36 17" stroke="url(#sktl-pink-grad)" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+    <!-- Left Scale strings & Pan -->
+    <path d="M8 17 L4 26 L12 26 Z" stroke="url(#sktl-pink-grad)" stroke-width="1.2" fill="rgba(244, 114, 182, 0.18)"/>
+    <!-- Right Scale strings & Pan -->
+    <path d="M36 17 L32 26 L40 26 Z" stroke="url(#sktl-pink-grad)" stroke-width="1.2" fill="rgba(244, 114, 182, 0.18)"/>
+    <!-- Base -->
+    <path d="M14 34 L30 34" stroke="url(#sktl-pink-grad)" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Typography -->
+  <text x="68" y="30" font-family="'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="13" font-weight="800" fill="#ffffff" letter-spacing="2.2">
+    SHE KNOWS
+  </text>
+  <text x="68" y="45" font-family="'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="10.5" font-weight="700" fill="url(#sktl-pink-grad)" letter-spacing="3.2">
+    THE LAW
+  </text>
+</svg>
